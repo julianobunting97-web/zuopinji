@@ -1,0 +1,90 @@
+[
+  {
+    "hash": "#design-analysis",
+    "images": [
+      {
+        "loaded": true
+      },
+      {
+        "loaded": true
+      },
+      {
+        "loaded": true
+      },
+      {
+        "loaded": true
+      },
+      {
+        "loaded": true
+      },
+      {
+        "loaded": true
+      }
+    ],
+    "test": "desktop-analysis-anchor",
+    "top": 108.2375030517578
+  },
+  {
+    "brokenImages": 0,
+    "clientWidth": 305,
+    "pageWidth": 305,
+    "test": "mobile320-final",
+    "width": 320
+  },
+  {
+    "boards": [
+      {
+        "loaded": true,
+        "width": 1271
+      },
+      {
+        "loaded": true,
+        "width": 1271
+      }
+    ],
+    "clientWidth": 375,
+    "hash": "#presentation-boards",
+    "pageWidth": 375,
+    "test": "mobile390-board-anchor",
+    "top": 292.3999938964844
+  },
+  {
+    "height": 9933,
+    "loaded": true,
+    "test": "board-full-image",
+    "width": 7016
+  },
+  {
+    "test": "board-zoom",
+    "value": "300%"
+  },
+  {
+    "test": "board-next",
+    "title": "空间意境与场景体验"
+  },
+  {
+    "clientWidth": 375,
+    "count": 8,
+    "firstCard": "倚崖寻境 · 黄鹿井村文旅",
+    "pageWidth": 375,
+    "test": "homepage-card"
+  },
+  {
+    "clientWidth": 1425,
+    "diagramCount": 6,
+    "document": "倚崖寻境-设计说明.pdf",
+    "galleryCount": 9,
+    "pageWidth": 1425,
+    "test": "desktop1440-final"
+  },
+  {
+    "renders": 26,
+    "test": "existing-people-park",
+    "title": "潍坊高新区人民公园"
+  },
+  {
+    "boards": 1,
+    "test": "existing-family-home",
+    "title": "三口之家侘寂风住宅设计"
+  }
+]

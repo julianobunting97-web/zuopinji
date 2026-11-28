@@ -1,5 +1,38 @@
 # Light Portfolio Website
 
+## Huanglujing Village project (2026-11-24)
+
+Completed the existing local draft at `/projects/huanglujing`, featured first on
+the homepage as “倚崖寻境 · 黄鹿井村文旅”. The content follows the final five-page
+`黄鹿井村文旅/output/pdf/倚崖寻境-设计说明.pdf` and final A1 boards: site context,
+cliffside buildings, productive gardens, waterfront circulation and a quieter
+accommodation branch. The page identifies the work as a concept proposal.
+
+- Includes 9 renderings, 6 plans/analysis images, 2 complete A1 boards and the
+  five-page design statement PDF download. Images retain the existing preview
+  and full-resolution WebP pairs; board originals are 7016 × 9933 pixels.
+- Adds project facts, the full subtitle, four visitor-route stops and direct
+  board links from both the homepage card and project page.
+- The new project has a landscape hero layout at desktop widths. The shared
+  page supports optional facts, routes and downloadable documents. Homepage
+  motion runs only on the homepage, preventing missing-hero GSAP warnings on
+  detail pages. Removing the body's 320px minimum avoids scrollbar overflow
+  at narrow desktop-emulated mobile widths.
+- `python -X utf8 scripts/audit-huanglujing-assets.py` audits source dimensions,
+  visual correspondence and PDF SHA-256 without editing source artwork.
+  `tmp/huanglujing-review/asset-manifest.json` records exact source paths and
+  hashes; `http-assets.json` records the 35 successful image/PDF HTTP checks.
+- Pre-edit files are retained under `backups/huanglujing-20261124` and their
+  copies were hash-verified before editing. Existing uncommitted project work
+  was retained. This is a local update; no commit, push or publication occurred.
+- Final validation: production build and asset-size check passed; desktop
+  1440px and mobile 390/320px layouts, homepage entry, section anchors, 7016 ×
+  9933 board loading, 300% zoom and next-image navigation were checked in the
+  browser. People's Park and family-home detail pages were also rechecked.
+  Browser results and screenshots are in `tmp/huanglujing-review`. The existing
+  homepage still emits one missing `.hero-title-cn` animation warning; detail
+  pages no longer initialize homepage animation.
+
 The working website remains in the repository root (React + Vite). The PDF
 portfolio is separate and was not changed during the light-theme redesign.
 

@@ -4,6 +4,7 @@ import PortfolioMotion from './components/PortfolioMotion'
 import PortfolioCard from './components/PortfolioCard'
 import ProfileCard from './components/ProfileCard'
 import { ProceduralVideoBackground } from './components/ProceduralVideoBackground'
+import { huanglujing } from './data/huanglujing'
 import { peoplePark } from './data/peoplePark'
 import RenderProcess from './components/RenderProcess'
 import { singleApartmentDiagrams, singleApartmentRenderProcess, familyHomeDiagrams, familyHomePresentationBoards } from './data/interiorUpdates'
@@ -137,6 +138,7 @@ const conceptSpaceVideos = [
 ]
 
 const projectCards = [
+  huanglujing,
   peoplePark,
   {
     slug: '1532-park',
@@ -564,7 +566,7 @@ function ProjectDetailPage({ project, onOpenMedia, onOpenImage }) {
   const videoIndex = boardIndex + (presentationBoards.length > 0 ? 1 : 0)
 
   return (
-    <main className="project-detail-page" id="top">
+    <main className={`project-detail-page${project.heroLayout ? ` project-detail-page-${project.heroLayout}` : ''}`} id="top">
       <section className="project-detail-hero">
         <div className="container project-detail-hero-grid">
           <div className="project-detail-copy">
@@ -572,8 +574,16 @@ function ProjectDetailPage({ project, onOpenMedia, onOpenImage }) {
               返回精选项目
             </a>
             <p className="eyebrow">{project.category}</p>
-            <h1>{project.title}</h1>
+            <h1>{project.detailTitle || project.title}</h1>
+            {project.subtitle ? <p className="project-detail-subtitle">{project.subtitle}</p> : null}
             <p>{project.description}</p>
+            {project.facts?.length ? (
+              <dl className="project-detail-facts">
+                {project.facts.map(fact => (
+                  <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>
+                ))}
+              </dl>
+            ) : null}
             <div className="project-detail-actions">
               {hasProcess ? (
                 <a className="button button-primary" href="#ai-render-process">查看 AI 渲染过程</a>
@@ -596,6 +606,9 @@ function ProjectDetailPage({ project, onOpenMedia, onOpenImage }) {
               ) : null}
               {diagrams.length > 0 ? (
                 <a className="button button-ghost" href="#design-analysis">查看设计分析</a>
+              ) : null}
+              {presentationBoards.length > 0 ? (
+                <a className="button button-ghost" href="#presentation-boards">查看完整展板</a>
               ) : null}
               {videos.length > 0 ? (
                 <button
@@ -646,7 +659,7 @@ function ProjectDetailPage({ project, onOpenMedia, onOpenImage }) {
                 )
               })
             ) : (
-              <img src={previewSrc(project.image)} alt={project.title} decoding="async" />
+              <img src={previewSrc(project.image)} alt={project.imageAlt || project.title} decoding="async" />
             )}
           </div>
         </div>
@@ -664,6 +677,17 @@ function ProjectDetailPage({ project, onOpenMedia, onOpenImage }) {
                 </article>
               ))}
             </div>
+            {project.visitorJourney ? (
+              <div className="project-visitor-journey">
+                <h2>{project.visitorJourney.title}</h2>
+                <p>{project.visitorJourney.description}</p>
+                <ol>
+                  {project.visitorJourney.stops.map(stop => (
+                    <li key={stop.title}><h3>{stop.title}</h3><p>{stop.text}</p></li>
+                  ))}
+                </ol>
+              </div>
+            ) : null}
           </div>
         </section>
       ) : null}
@@ -745,6 +769,15 @@ function ProjectDetailPage({ project, onOpenMedia, onOpenImage }) {
                 </figure>
               ))}
             </div>
+            {project.documents?.length ? (
+              <div className="project-document-links">
+                {project.documents.map(document => (
+                  <a key={document.href} href={document.href} download={document.download}>
+                    <strong>下载{document.title}</strong><span>{document.meta}</span>
+                  </a>
+                ))}
+              </div>
+            ) : null}
           </div>
         </section>
       ) : null}
@@ -928,7 +961,7 @@ export default function App() {
 
   return (
     <div className="page-shell">
-      <PortfolioMotion />
+      {!activeProject ? <PortfolioMotion /> : null}
       <div className={`floating-nav${navCompact ? ' is-compact' : ''}`}>
         <div className={`container nav-surface${navCompact ? ' is-compact' : ''}`}>
           <a className="brand" href={activeProject ? '/' : '#top'}>
@@ -1100,11 +1133,13 @@ export default function App() {
             <SectionHeader
               index="02"
               title="精选项目"
-              description="从空间改造、室内设计到 AIGC 概念表达，呈现我对场所、体验与视觉叙事的持续探索。"
+              description="展示乡村文旅、公共景观、室内设计及 AIGC 概念空间项目。"
             />
 
             <div className="projects-grid">
-              {projectCards.map((project) => (
+              {projectCards.map((project) => {
+                const cardBoards = project.cardBoards || project.boards
+                return (
                 <PortfolioCard
                   as="article"
                   key={project.title}
@@ -1114,10 +1149,10 @@ export default function App() {
                   <div
                     className={`project-visual${project.visualMode ? ` project-visual-${project.visualMode}` : ''}`}
                   >
-                    {project.boards ? (
+                    {cardBoards ? (
                       <div className="project-board-strip">
-                        {project.boards.map((board, index) => {
-                          const boardItems = project.boards.map((item, boardIndex) => ({
+                        {cardBoards.map((board, index) => {
+                          const boardItems = cardBoards.map((item, boardIndex) => ({
                             ...item,
                             title: `展板 ${String(boardIndex + 1).padStart(2, '0')}`,
                             meta: project.title,
@@ -1131,14 +1166,14 @@ export default function App() {
                               aria-label={`查看${project.title}展板 ${index + 1} 原图`}
                               onClick={() => setImagePreview({ items: boardItems, index })}
                             >
-                              <img className="motion-visual" src={previewSrc(board.src)} alt={board.alt} loading="lazy" decoding="async" />
+                              <img src={previewSrc(board.src)} alt={board.alt} loading="lazy" decoding="async" />
                               <span className="project-board-open" aria-hidden="true">查看原图</span>
                             </button>
                           )
                         })}
                       </div>
                     ) : (
-                      <img className="motion-visual" src={previewSrc(project.image)} alt={project.title} loading="lazy" decoding="async" />
+                      <img className="motion-visual" src={previewSrc(project.image)} alt={project.imageAlt || project.title} loading="lazy" decoding="async" />
                     )}
                   </div>
                   <div className="project-info">
@@ -1176,6 +1211,12 @@ export default function App() {
                             <a className="project-media-trigger" href={`/projects/${project.slug}#design-analysis`}>
                               <strong>设计分析</strong>
                               <span>{project.media.diagrams.length} 张分析图</span>
+                            </a>
+                          ) : null}
+                          {project.presentationBoards?.length > 0 ? (
+                            <a className="project-media-trigger" href={`/projects/${project.slug}#presentation-boards`}>
+                              <strong>方案展板</strong>
+                              <span>{project.presentationBoards.length} 张完整展板</span>
                             </a>
                           ) : null}
                           {project.media.videos.length > 0 ? (
@@ -1245,7 +1286,8 @@ export default function App() {
                     ) : null}
                   </div>
                 </PortfolioCard>
-              ))}
+                )
+              })}
             </div>
           </div>
         </section>

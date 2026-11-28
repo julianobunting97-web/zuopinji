@@ -1,0 +1,212 @@
+[
+  {
+    "file": "board-01.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 14165506
+  },
+  {
+    "file": "board-01.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 554288
+  },
+  {
+    "file": "board-02.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 12253422
+  },
+  {
+    "file": "board-02.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 455122
+  },
+  {
+    "file": "cliff-section.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 269200
+  },
+  {
+    "file": "cliff-section.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 117790
+  },
+  {
+    "file": "east-west-elevation.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 214108
+  },
+  {
+    "file": "east-west-elevation.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 70548
+  },
+  {
+    "file": "existing-site.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 764946
+  },
+  {
+    "file": "existing-site.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 449768
+  },
+  {
+    "file": "master-plan.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 2640472
+  },
+  {
+    "file": "master-plan.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 323930
+  },
+  {
+    "file": "program-zones.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 699546
+  },
+  {
+    "file": "program-zones.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 431698
+  },
+  {
+    "file": "visitor-routes.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 598954
+  },
+  {
+    "file": "visitor-routes.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 356388
+  },
+  {
+    "file": "design-statement.pdf",
+    "status": 200,
+    "type": "application/pdf",
+    "bytes": 4292742
+  },
+  {
+    "file": "cliffside-inn.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 1001760
+  },
+  {
+    "file": "cliffside-inn.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 290402
+  },
+  {
+    "file": "curved-garden.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 1164866
+  },
+  {
+    "file": "curved-garden.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 349834
+  },
+  {
+    "file": "entry-terraces.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 1134144
+  },
+  {
+    "file": "entry-terraces.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 324010
+  },
+  {
+    "file": "inn-corridor.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 307944
+  },
+  {
+    "file": "inn-corridor.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 161732
+  },
+  {
+    "file": "river-boardwalk.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 774630
+  },
+  {
+    "file": "river-boardwalk.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 203114
+  },
+  {
+    "file": "site-aerial.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 1009258
+  },
+  {
+    "file": "site-aerial.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 274892
+  },
+  {
+    "file": "stone-courtyard.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 503492
+  },
+  {
+    "file": "stone-courtyard.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 270724
+  },
+  {
+    "file": "stream-lab.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 1198596
+  },
+  {
+    "file": "stream-lab.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 375896
+  },
+  {
+    "file": "water-courtyard.full.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 1176540
+  },
+  {
+    "file": "water-courtyard.preview.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 355482
+  }
+]

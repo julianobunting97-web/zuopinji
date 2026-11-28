@@ -1,0 +1,196 @@
+{
+  "sourceRoot": "E:\\桌面\\作品集作品素材合集\\黄鹿井村文旅",
+  "files": [
+    {
+      "source": "A展板/展板/01_黄鹿井村文旅_A1竖版_20261115_v1.png",
+      "sourceSha256": "0d8b9361986396978f53853c8acd1ad009c0f4ef5a3e5dfc53c752531ce5bf29",
+      "full": "portfolio/huanglujing/boards/board-01.full.webp",
+      "fullSha256": "6eddef22ebb6b28e50daa8dcffbaa0d8bfcbf75183d83f0c463f96c224598a58",
+      "width": 7016,
+      "height": 9933,
+      "previewWidth": 1271,
+      "previewHeight": 1800,
+      "thumbnailMeanError": 0.2114
+    },
+    {
+      "source": "A展板/展板/02_倚崖寻境_A1竖版_202617_v1.png",
+      "sourceSha256": "a012cade36433885085d38e8bf676ccf4b08174d644feb259ca808ced2e4ad09",
+      "full": "portfolio/huanglujing/boards/board-02.full.webp",
+      "fullSha256": "b3da0412730393b896f8044dd7a571f4149f335da86f9d3a6ab17a61d3c051e3",
+      "width": 7016,
+      "height": 9933,
+      "previewWidth": 1271,
+      "previewHeight": 1800,
+      "thumbnailMeanError": 0.1348
+    },
+    {
+      "source": "output/.pdf-work-20261120/deck-elevation.jpg",
+      "sourceSha256": "bcef13887eda5cf8e05b3c2bf4a6faaa6377131f0bb8d9c3ec8c672dd9e305e1",
+      "full": "portfolio/huanglujing/diagrams/cliff-section.full.webp",
+      "fullSha256": "0a51cdb7b60dda0f9dd80beaa4844167bf55c2db0209ec5fc87ff2914c149a74",
+      "width": 1881,
+      "height": 716,
+      "previewWidth": 1600,
+      "previewHeight": 609,
+      "thumbnailMeanError": 0.408
+    },
+    {
+      "source": "A展板/分析图/东西立面.png",
+      "sourceSha256": "51591cbc0e3094f604ad28d4c51dddbd4de3aa95d0d37f9e561bdd9ea6fb825f",
+      "full": "portfolio/huanglujing/diagrams/east-west-elevation.full.webp",
+      "fullSha256": "730f662c062ce5261380964e42679313f5ba03a6ab752ed97c4f25a94b070476",
+      "width": 2172,
+      "height": 724,
+      "previewWidth": 1600,
+      "previewHeight": 533,
+      "thumbnailMeanError": 0.0754
+    },
+    {
+      "source": "output/.pdf-work-20261120/deck-site.jpg",
+      "sourceSha256": "e78cca8f135794adaf219da27520d9273c4f43e592517e58028a307aca61282f",
+      "full": "portfolio/huanglujing/diagrams/existing-site.full.webp",
+      "fullSha256": "f1704f7747f50188850b95d4f3f5e9b53a6e9b2d17ee35566d8b7efc6f30e8ba",
+      "width": 1700,
+      "height": 1069,
+      "previewWidth": 1600,
+      "previewHeight": 1006,
+      "thumbnailMeanError": 0.169
+    },
+    {
+      "source": "output/.huanglujing-booklet-qa/watercolor-plan.png",
+      "sourceSha256": "2e7f505d6fc318a86be145f27b220a1bd8ccd95f905002d9190c61579eba67b8",
+      "full": "portfolio/huanglujing/diagrams/master-plan.full.webp",
+      "fullSha256": "1d758a0302e8d906942c02f58a7680affece3d1ab4979980aa97920517051ddc",
+      "width": 5595,
+      "height": 3065,
+      "previewWidth": 1600,
+      "previewHeight": 876,
+      "thumbnailMeanError": 0.1431
+    },
+    {
+      "source": "A展板/分析图/功能分区.png",
+      "sourceSha256": "3bbe112b579a7849bd6800ea63bedf774c97e79844948fa67947e314c64e47a2",
+      "full": "portfolio/huanglujing/diagrams/program-zones.full.webp",
+      "fullSha256": "bac76c8d3e0dd29be2372a3e799c0c1505733f4dc61d55db0471bf4def306eed",
+      "width": 1650,
+      "height": 953,
+      "previewWidth": 1600,
+      "previewHeight": 924,
+      "thumbnailMeanError": 0.1979
+    },
+    {
+      "source": "A展板/分析图/动线分析.png",
+      "sourceSha256": "45bd256ef36c47cfc34b5726ead01e4a4a9048be45193450e2438aea0f5a8747",
+      "full": "portfolio/huanglujing/diagrams/visitor-routes.full.webp",
+      "fullSha256": "4baeb10d6e78f77b4ec71f2f6c2fdd87dbe96d51fbcbfa0363c40dcd59c176ee",
+      "width": 1651,
+      "height": 953,
+      "previewWidth": 1600,
+      "previewHeight": 924,
+      "thumbnailMeanError": 0.2048
+    },
+    {
+      "source": "A展板/效果图/建筑学长_1794821712315.png",
+      "sourceSha256": "a521b930f6ab4bab301fa520557e668b9aef8dcc22e1c1b45bb23f083800e1f4",
+      "full": "portfolio/huanglujing/renders/cliffside-inn.full.webp",
+      "fullSha256": "180cf8d298a9a4236d1f9807d44ba193ea1edcabd5a6af0cae46ab65f5c14dc3",
+      "width": 2752,
+      "height": 1520,
+      "previewWidth": 1600,
+      "previewHeight": 884,
+      "thumbnailMeanError": 0.1717
+    },
+    {
+      "source": "A展板/效果图/1.png",
+      "sourceSha256": "b93a828b75bd49d07aa7c315e8ad50597343325398610922d74650cdee1b5656",
+      "full": "portfolio/huanglujing/renders/curved-garden.full.webp",
+      "fullSha256": "0daa51d8efd57446c5e95d858b5862975d9ae02289ae3ac7135f2a71ae1273a2",
+      "width": 2752,
+      "height": 1520,
+      "previewWidth": 1600,
+      "previewHeight": 884,
+      "thumbnailMeanError": 0.1503
+    },
+    {
+      "source": "A展板/入口滑梯.png",
+      "sourceSha256": "8f0ca3218e48e73c45bd757946b30d2ff90c89613b1b3b37448492d387c73d40",
+      "full": "portfolio/huanglujing/renders/entry-terraces.full.webp",
+      "fullSha256": "19d3cdd722ea26dd694a71f65a85fd576451355160dd4619c9918b23a38f7933",
+      "width": 2752,
+      "height": 1520,
+      "previewWidth": 1600,
+      "previewHeight": 884,
+      "thumbnailMeanError": 0.1958
+    },
+    {
+      "source": "A展板/分析图/04_民宿连廊_局部参考.png",
+      "sourceSha256": "0cd5ed6b3dc30316d802b5ba29a000592a868b282de924073d968dd60fc51483",
+      "full": "portfolio/huanglujing/renders/inn-corridor.full.webp",
+      "fullSha256": "175b7afdb3c8509e0bad8b9ad30e19a95eb25cb5814794ba95b2a5e465cc5f9b",
+      "width": 1711,
+      "height": 919,
+      "previewWidth": 1600,
+      "previewHeight": 859,
+      "thumbnailMeanError": 0.255
+    },
+    {
+      "source": "A展板/效果图/建筑学长_1794654076551.png",
+      "sourceSha256": "d0030d8865273982ef8ee9b211c3149370fbaf30f24143e760c4ffc65ec22f4f",
+      "full": "portfolio/huanglujing/renders/river-boardwalk.full.webp",
+      "fullSha256": "7f5d71e27f03998465fb653ef04a63d0315a4e08c744d05ecc93c09bb9e69abf",
+      "width": 2752,
+      "height": 1520,
+      "previewWidth": 1600,
+      "previewHeight": 884,
+      "thumbnailMeanError": 0.193
+    },
+    {
+      "source": "A展板/鸟瞰.png",
+      "sourceSha256": "8b6c508f934e1fa6a96e7a37381a3bcf6edc3c7aad91e0337a33eb86d9c28355",
+      "full": "portfolio/huanglujing/renders/site-aerial.full.webp",
+      "fullSha256": "8f6da05c7957bc8d9aed8df12f60c708d73ccdee0776ff0746544dc9f4a4b91a",
+      "width": 2752,
+      "height": 1520,
+      "previewWidth": 1600,
+      "previewHeight": 884,
+      "thumbnailMeanError": 0.1623
+    },
+    {
+      "source": "A展板/分析图/03_石墙庭院_局部参考.png",
+      "sourceSha256": "6c9d92dc722c9bc3c26c1afa6706c7191948aa65eb162432adb5dc66291d5bbf",
+      "full": "portfolio/huanglujing/renders/stone-courtyard.full.webp",
+      "fullSha256": "92dffc7f341a15672bb56415f76d9af30ce4cdbcc3b14e599b9543e9db050137",
+      "width": 1847,
+      "height": 851,
+      "previewWidth": 1600,
+      "previewHeight": 737,
+      "thumbnailMeanError": 0.207
+    },
+    {
+      "source": "A展板/山溪分水实验场2.png",
+      "sourceSha256": "6538b2c3bd98fef41e9949f4c724d7dd101048fc2c86dd25146bb61f651ab5f9",
+      "full": "portfolio/huanglujing/renders/stream-lab.full.webp",
+      "fullSha256": "a2226419937c478d06442960ebf88ff64a6a67fd612091194ac6abc5e003258c",
+      "width": 2752,
+      "height": 1520,
+      "previewWidth": 1600,
+      "previewHeight": 884,
+      "thumbnailMeanError": 0.1594
+    },
+    {
+      "source": "A展板/效果图/西南侧水庭节点2(1).png",
+      "sourceSha256": "5396706753b1b38758f093dd00d526758da232bffecd8d11361358b66b046adc",
+      "full": "portfolio/huanglujing/renders/water-courtyard.full.webp",
+      "fullSha256": "5873c57f95262d82b896c24f8be254651d6e536780323ea0aff841809d551f75",
+      "width": 2752,
+      "height": 1375,
+      "previewWidth": 1600,
+      "previewHeight": 799,
+      "thumbnailMeanError": 0.1626
+    }
+  ],
+  "pdf": {
+    "source": "output\\pdf\\倚崖寻境-设计说明.pdf",
+    "sha256": "d58e121dbe25cd4550f034bc08775e7934c01689726720e027fa745ed14fcfa5"
+  }
+}

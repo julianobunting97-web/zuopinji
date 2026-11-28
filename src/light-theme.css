@@ -1,5 +1,6 @@
 /* Light editorial theme. Layout and interaction primitives stay in styles.css. */
 body {
+  min-width: 0;
   background: linear-gradient(115deg, #f8f7f2 0%, var(--bg) 58%, #efeee5 100%);
   color: var(--text);
 }
@@ -178,6 +179,34 @@ html { scroll-padding-top: 108px; }
 .project-detail-hero::before { background: linear-gradient(130deg, #e9eddf80, transparent 70%); }
 .project-detail-copy h1 { font-family: var(--font-editorial); font-weight: 400; font-size: clamp(2.4rem,4vw,4.8rem); line-height: 1.35; letter-spacing: .01em; }
 .project-detail-copy > p:last-of-type { color: var(--muted); }
+.project-detail-subtitle { margin: 0 0 20px; color: var(--accent-strong); font-size: 1rem; letter-spacing: .04em; }
+.project-detail-page-landscape .project-detail-cover img { display: block; aspect-ratio: auto; object-fit: contain; }
+@media (min-width: 1024px) {
+  .project-detail-page-landscape .project-detail-hero { padding-top: 56px; }
+  .project-detail-page-landscape .project-detail-hero-grid { grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); gap: 48px; }
+}
+.project-detail-facts { display: grid; gap: 10px; margin: 24px 0; padding: 20px 0; border-block: 1px solid var(--line); font-size: .875rem; line-height: 1.7; }
+.project-detail-facts > div { display: grid; grid-template-columns: 5.5em minmax(0,1fr); gap: 12px; }
+.project-detail-facts dt { color: var(--muted); }
+.project-detail-facts dd { margin: 0; color: var(--text); }
+.project-visitor-journey { margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line); }
+.project-visitor-journey > h2 { margin: 0 0 12px; font-family: var(--font-editorial); font-size: clamp(1.5rem,2vw,2rem); font-weight: 400; }
+.project-visitor-journey p { color: var(--muted); line-height: 1.9; }
+.project-visitor-journey ol { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 28px; margin: 30px 0 0; padding: 0; list-style: none; }
+.project-visitor-journey li { padding-top: 18px; border-top: 2px solid var(--accent); }
+.project-visitor-journey h3 { margin: 0; font-size: 1.1rem; font-weight: 500; color: var(--accent-strong); }
+.project-visitor-journey li p { margin-bottom: 0; }
+.project-document-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; }
+.project-document-links a { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 16px 20px; border: 1px solid var(--line-strong); border-radius: 4px; color: var(--accent-strong); text-decoration: none; }
+.project-document-links a:hover, .project-document-links a:focus-visible { background: #e7ecdf; }
+.project-document-links strong { font-weight: 500; }
+.project-document-links span { color: var(--muted); font-size: .875rem; }
+@media (max-width: 760px) {
+  .project-visitor-journey ol { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 18px; }
+}
+@media (max-width: 420px) {
+  .project-visitor-journey ol { grid-template-columns: 1fr; gap: 22px; }
+}
 .project-detail-cover { border-color: var(--line); border-radius: 8px; background: #e8eade; }
 .project-detail-cover-boards { grid-template-columns: repeat(auto-fit,minmax(0,1fr)); }
 .project-detail-cover-boards img { background: var(--surface); border-radius: 2px; }
